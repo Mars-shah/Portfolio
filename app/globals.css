@@ -165,14 +165,14 @@ nav {
 .scene {
   position: absolute;
   inset: 0;
-  z-index: -1;
+  pointer-events: none;
 }
-canvas {
+.landscape {
   position: absolute;
   right: calc((100% - min(100%, 1440px)) / 2);
   height: 100%;
   width: min(68%, 980px);
-  image-rendering: pixelated;
+  aspect-ratio: 480 / 300;
   mask-image: linear-gradient(
     90deg,
     transparent,
@@ -188,6 +188,8 @@ canvas {
   background: linear-gradient(0deg, var(--bg), transparent 17%);
 }
 .intro {
+  position: relative;
+  pointer-events: none;
   padding-block: clamp(76px, 7vw, 110px) 100px;
 }
 .eyebrow,
@@ -381,7 +383,7 @@ footer {
   background: var(--panel);
 }
 @media (max-width: 1440px) {
-  canvas {
+  .landscape {
     mask-image: linear-gradient(90deg, transparent, #000 42%);
   }
 }
@@ -390,7 +392,7 @@ footer {
   .links {
     gap: 20px;
   }
-  canvas {
+  .landscape {
     width: 80%;
     right: -8%;
     mask-image: linear-gradient(90deg, transparent 6%, #000 46%);
@@ -464,7 +466,7 @@ footer {
     gap: 8px;
     height: 44px;
   }
-  canvas {
+  .landscape {
     inset: auto 0 0 auto;
     width: 110%;
     height: 65vw;
@@ -531,7 +533,7 @@ footer {
   }
 }
 @media (min-width: 761px) and (max-width: 1190px) {
-  canvas {
+  .landscape {
     height: auto;
     bottom: 0;
     mask-image:
@@ -548,4 +550,47 @@ footer {
     border: none;
     box-shadow: none;
   }
+}
+.landscape canvas {
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+}
+/* The cabin occupies x=339–419 and y=150–210 in the 480 × 300 artwork. */
+.cabin {
+  position: absolute;
+  left: 78.96%;
+  top: 60%;
+  translate: -50% -50%;
+  width: 16.67%;
+  height: 20%;
+  min-height: 44px;
+  min-width: 44px;
+  pointer-events: auto;
+  border-radius: 12px;
+}
+.cabin span {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 6px);
+  padding: 7px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  background: var(--bg);
+  color: var(--accent);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  opacity: 0;
+  pointer-events: none;
+}
+.cabin:is(:hover, :focus-visible) {
+  background: radial-gradient(ellipse at 50% 70%, #ffb64955, transparent 72%);
+}
+.cabin:is(:hover, :focus-visible) span {
+  opacity: 1;
+}
+.intro > * {
+  width: fit-content;
+  pointer-events: auto;
 }

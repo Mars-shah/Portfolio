@@ -1,4 +1,5 @@
 "use client";
+import { pineAndPostUrl } from "./projects";
 import { useEffect, useRef } from "react";
 
 // Sky, horizon, distant rock, lit rock, forest, shore, water, moonlight
@@ -227,9 +228,20 @@ export default function Landscape() {
     return () => observer.disconnect();
   }, []);
   return (
-    <div className="scene" aria-hidden>
-      <canvas width="480" height="300" ref={canvas} />
-      <div className="snow">
+    <div className="scene">
+      <div className="landscape">
+        <canvas width="480" height="300" ref={canvas} aria-hidden />
+        <a
+          className="cabin"
+          href={pineAndPostUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Play Pine & Post in a new tab"
+        >
+          <span>Play Pine &amp; Post ↗</span>
+        </a>
+      </div>
+      <div className="snow" aria-hidden>
         {Array.from({ length: 44 }, (_, i) => (
           <i
             key={i}

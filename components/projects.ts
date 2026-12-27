@@ -1,3 +1,5 @@
+export const pineAndPostUrl = "https://pine-and-post.vercel.app/";
+
 export const projects = [
   {
     date: "12 / 2026",
@@ -8,7 +10,7 @@ export const projects = [
     image: "/images/PineAndPost.png",
     github: null,
     caseStudy: null,
-    live: "https://pine-and-post.vercel.app/",
+    live: pineAndPostUrl,
   },
 
   {

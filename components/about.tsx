@@ -12,9 +12,7 @@ export default function About() {
           <p className="fade-up delay-4 max-w-2xl text-lg leading-8 text-neutral-400">
             I&apos;m studying software and biomedical engineering at McMaster. I
             like working on both sides of an application, from how data is
-            stored to how someone reads it on a phone. Right now, I&apos;m
-            bringing BioTrack to mobile and refining the guest experience in
-            Pine &amp; Post.
+            stored to how someone reads it on a phone.
           </p>
         </div>
       </div>
