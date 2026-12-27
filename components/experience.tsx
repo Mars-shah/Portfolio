@@ -26,6 +26,14 @@ const experiences = [
       "Working across website design, digital marketing, content strategy, and online growth.",
   },
   {
+    year: "2022 — 2024",
+    image: "/logos/health-leadership.svg",
+    organization: "HOSA",
+    role: "Chapter President",
+    description:
+      "Promoted HOSA at my high school, managed student registration, and led workshops to prepare members for the annual SLC competition.",
+  },
+  {
     year: "2019 — 2024",
     image: "/logos/aircadets.png",
     organization: "Royal Canadian Air Cadets",
