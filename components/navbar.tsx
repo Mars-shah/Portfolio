@@ -1,8 +1,8 @@
 "use client";
+import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import {
-  Trees,
   Snowflake,
   Sun,
   Leaf,
@@ -63,9 +63,9 @@ export default function Navbar() {
       }}
     >
       <div className="wrap bar">
-        <Link className="brand" href="/">
-          <Trees size={26} />
-          Marut Shah
+        <Link className="brand" href="/" aria-label="Marut Shah home">
+          <Image src="/icon.svg" width={40} height={40} alt="" unoptimized />
+          <span>Marut Shah</span>
         </Link>
         <button
           className="mobile"
