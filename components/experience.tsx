@@ -27,7 +27,7 @@ const experiences = [
   },
   {
     year: "2022 — 2024",
-    image: "/logos/health-leadership.svg",
+    image: "/logos/hosa.svg",
     organization: "HOSA",
     role: "Chapter President",
     description:
