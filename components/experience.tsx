@@ -2,7 +2,7 @@ import Image from "next/image";
 
 const experiences = [
   {
-    year: "2026 — PRESENT",
+    year: "2027 — PRESENT",
     image: "/logos/maclogo.png",
     organization: "McMaster University Computing and Software Department",
     role: "Research Assistant II",
