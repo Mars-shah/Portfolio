@@ -1,4 +1,4 @@
-import { Mail, ArrowUpRight } from "lucide-react";
+import { Mail } from "lucide-react";
 const email = "shahmarut01@gmail.com";
 export function Socials() {
   return (
@@ -29,15 +29,8 @@ export function Socials() {
 export default function Contact() {
   return (
     <section id="contact">
-      <div className="wrap">
+      <div className="wrap flex flex-wrap items-center justify-between gap-5">
         <h2>Let’s connect.</h2>
-        <a
-          className="inline-flex items-center gap-2 py-4"
-          href={"mailto:" + email}
-        >
-          {email}
-          <ArrowUpRight size={18} />
-        </a>
         <Socials />
       </div>
     </section>

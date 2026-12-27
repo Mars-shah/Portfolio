@@ -1,4 +1,4 @@
-import Image from "next/image";
+import BackgroundEntry from "./BackgroundEntry";
 
 const experiences = [
   {
@@ -39,45 +39,16 @@ export default function Experience() {
   return (
     <section
       id="experience"
-      className="fade-up delay-4 border-t px-5 md:px-8 py-16 border-neutral-800 md:py-20"
+      className="fade-up delay-4 border-t px-5 md:px-8 py-10 border-neutral-800 md:py-14"
     >
       <div className="mx-auto max-w-6xl">
         <p className="text-sm uppercase tracking-[0.2em] text-neutral-400">
           Experience
         </p>
 
-        <div className="mt-8">
+        <div className="mt-6">
           {experiences.map((experience) => (
-            <div
-              key={experience.organization}
-              className="grid gap-6 border-t py-8 border-neutral-800 md:grid-cols-[1fr_2fr]"
-            >
-              <div>
-                <p className="text-sm text-neutral-400">{experience.year}</p>
-
-                <div className="relative mt-5 h-16 w-24 rounded-lg bg-white [&_img]:p-2">
-                  <Image
-                    src={experience.image}
-                    alt={`${experience.organization} logo`}
-                    fill
-                    sizes="144px"
-                    className="object-contain"
-                  />
-                </div>
-              </div>
-
-              <div>
-                <h3 className="text-2xl font-semibold tracking-tight">
-                  {experience.organization}
-                </h3>
-
-                <p className="mt-2 text-neutral-400">{experience.role}</p>
-
-                <p className="mt-5 max-w-2xl leading-7 text-neutral-400">
-                  {experience.description}
-                </p>
-              </div>
-            </div>
+            <BackgroundEntry key={experience.organization} {...experience} />
           ))}
         </div>
       </div>
