@@ -7,7 +7,7 @@ const experiences = [
     organization: "McMaster University Computing and Software Department",
     role: "Research Assistant II",
     description:
-      "Working in collobration with MIRA towards software accessibility under Dr.Mosser",
+      "Working in collobration with MIRA towards software development and accessibility under Dr.Mosser",
   },
   {
     year: "2026 — PRESENT",
