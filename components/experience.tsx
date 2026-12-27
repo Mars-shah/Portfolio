@@ -3,6 +3,14 @@ import Image from "next/image";
 const experiences = [
   {
     year: "2026 — PRESENT",
+    image: "/logos/maclogo.png",
+    organization: "McMaster University Computing and Software Department",
+    role: "Research Assistant II",
+    description:
+      "Working in collobration with MIRA towards software accessibility under Dr.Mosser",
+  },
+  {
+    year: "2026 — PRESENT",
     image: "/logos/cansbx.png",
     organization: "McMaster Aviation Space Systems",
     role: "CAN-SBX Embedded Software & Science",
