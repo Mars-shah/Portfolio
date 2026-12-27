@@ -25,12 +25,12 @@ const stack = [
 
 export default function BioTrackPage() {
   return (
-    <main className="bg-white text-neutral-900 dark:bg-neutral-950 dark:text-white">
+    <main>
       <Navbar />
 
-      <section className="px-8 py-24 md:py-32">
+      <section className="px-5 md:px-8 py-10 md:py-16">
         <div className="mx-auto max-w-6xl">
-          <p className="text-sm uppercase tracking-[0.2em] text-neutral-500">
+          <p className="text-sm uppercase tracking-[0.2em] text-neutral-400">
             Project / 2026
           </p>
 
@@ -38,7 +38,7 @@ export default function BioTrackPage() {
             BioTrack
           </h1>
 
-          <p className="mt-8 max-w-3xl text-xl leading-9 text-neutral-600 dark:text-neutral-400">
+          <p className="mt-8 max-w-3xl text-xl leading-9 text-neutral-400">
             A full-stack health tracking application built to help users record,
             manage, and visualize personal health metrics through a responsive
             dashboard.
@@ -49,7 +49,7 @@ export default function BioTrackPage() {
               href="https://github.com/Mars-shah/BioTrack"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 border-b border-neutral-900 pb-1 font-medium dark:border-white"
+              className="inline-flex items-center gap-2 border-b border-neutral-400 pb-1 font-medium dark:border-white"
             >
               GitHub <ArrowUpRight size={15} />
             </a>
@@ -58,7 +58,7 @@ export default function BioTrackPage() {
               href="https://bio-track-amber.vercel.app"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2text-neutral-500 transition hover:text-neutral-900 dark:hover:text-white"
+              className="inline-flex items-center gap-2 text-neutral-400 transition hover:text-white"
             >
               Live Site <ArrowUpRight size={15} />
             </a>
@@ -66,10 +66,9 @@ export default function BioTrackPage() {
         </div>
       </section>
 
-
-      <section className="px-8">
+      <section className="px-5 md:px-8">
         <div className="mx-auto max-w-6xl">
-          <div className="relative aspect-[16/9] overflow-hidden border border-neutral-200 bg-neutral-100 dark:border-neutral-800 dark:bg-neutral-900">
+          <div className="relative aspect-[16/9] overflow-hidden border bg-neutral-100 border-neutral-800 dark:bg-neutral-900">
             <Image
               src="/images/WebsitePreviewDash-3.png"
               alt="BioTrack dashboard"
@@ -81,10 +80,10 @@ export default function BioTrackPage() {
         </div>
       </section>
 
-      <section className="px-8 py-24 md:py-32">
-        <div className="mx-auto grid max-w-6xl gap-12 md:grid-cols-[1fr_2fr]">
+      <section className="px-5 md:px-8 py-10 md:py-16">
+        <div className="mx-auto grid max-w-6xl gap-5 md:grid-cols-[1fr_2fr]">
           <div>
-            <p className="text-sm uppercase tracking-[0.2em] text-neutral-500">
+            <p className="text-sm uppercase tracking-[0.2em] text-neutral-400">
               Overview
             </p>
           </div>
@@ -94,33 +93,33 @@ export default function BioTrackPage() {
               Turning health data into something easier to understand.
             </h2>
 
-            <p className="mt-8 max-w-3xl text-lg leading-8 text-neutral-600 dark:text-neutral-400">
+            <p className="mt-8 max-w-3xl text-lg leading-8 text-neutral-400">
               BioTrack allows users to log personal health information including
-              heart rate, weight, steps, and sleep. The application then presents
-              that data through a dashboard with historical trends and recent
-              metrics.
+              heart rate, weight, steps, and sleep. The application then
+              presents that data through a dashboard with historical trends and
+              recent metrics.
             </p>
 
-            <p className="mt-6 max-w-3xl text-lg leading-8 text-neutral-600 dark:text-neutral-400">
-              I built the application as a full-stack project, connecting a React
-              frontend to a FastAPI backend and PostgreSQL database while handling
-              authentication, protected routes, and user-specific data.
+            <p className="mt-6 max-w-3xl text-lg leading-8 text-neutral-400">
+              I built the application as a full-stack project, connecting a
+              React frontend to a FastAPI backend and PostgreSQL database while
+              handling authentication, protected routes, and user-specific data.
             </p>
           </div>
         </div>
       </section>
 
-      <section className="border-t border-neutral-200 px-8 py-24 dark:border-neutral-800 md:py-32">
+      <section className="border-t px-5 md:px-8 py-10 border-neutral-800 md:py-16">
         <div className="mx-auto max-w-6xl">
-          <p className="text-sm uppercase tracking-[0.2em] text-neutral-500">
+          <p className="text-sm uppercase tracking-[0.2em] text-neutral-400">
             Core Features
           </p>
 
-          <div className="mt-12 grid gap-x-12 gap-y-0 md:grid-cols-2">
+          <div className="mt-12 grid gap-x-12 gap-y-0 md:grid-cols-[1fr_2fr]">
             {features.map((feature) => (
               <div
                 key={feature}
-                className="border-t border-neutral-200 py-6 text-lg dark:border-neutral-800"
+                className="border-t py-6 text-lg border-neutral-800"
               >
                 {feature}
               </div>
@@ -129,9 +128,9 @@ export default function BioTrackPage() {
         </div>
       </section>
 
-      <section className="px-8 pb-24 md:pb-32">
+      <section className="px-5 md:px-8 pb-24 md:pb-32">
         <div className="mx-auto max-w-6xl">
-          <div className="relative aspect-[16/9] overflow-hidden border border-neutral-200 bg-neutral-100 dark:border-neutral-800 dark:bg-neutral-900">
+          <div className="relative aspect-[16/9] overflow-hidden border bg-neutral-100 border-neutral-800 dark:bg-neutral-900">
             <Image
               src="/images/WebsitePreviewDash-2.png"
               alt="BioTrack health trends interface"
@@ -144,10 +143,10 @@ export default function BioTrackPage() {
         </div>
       </section>
 
-      <section className="border-t border-neutral-200 px-8 py-24 dark:border-neutral-800 md:py-32">
-        <div className="mx-auto grid max-w-6xl gap-12 md:grid-cols-[1fr_2fr]">
+      <section className="border-t px-5 md:px-8 py-10 border-neutral-800 md:py-16">
+        <div className="mx-auto grid max-w-6xl gap-5 md:grid-cols-[1fr_2fr]">
           <div>
-            <p className="text-sm uppercase tracking-[0.2em] text-neutral-500">
+            <p className="text-sm uppercase tracking-[0.2em] text-neutral-400">
               Stack
             </p>
           </div>
@@ -156,7 +155,7 @@ export default function BioTrackPage() {
             {stack.map((item) => (
               <p
                 key={item}
-                className="border-b border-neutral-200 py-4 text-lg dark:border-neutral-800"
+                className="border-b py-4 text-lg border-neutral-800"
               >
                 {item}
               </p>
@@ -165,10 +164,10 @@ export default function BioTrackPage() {
         </div>
       </section>
 
-      <section className="border-t border-neutral-200 px-8 py-24 dark:border-neutral-800 md:py-32">
-        <div className="mx-auto grid max-w-6xl gap-12 md:grid-cols-[1fr_2fr]">
+      <section className="border-t px-5 md:px-8 py-10 border-neutral-800 md:py-16">
+        <div className="mx-auto grid max-w-6xl gap-5 md:grid-cols-[1fr_2fr]">
           <div>
-            <p className="text-sm uppercase tracking-[0.2em] text-neutral-500">
+            <p className="text-sm uppercase tracking-[0.2em] text-neutral-400">
               Architecture
             </p>
           </div>
@@ -176,40 +175,40 @@ export default function BioTrackPage() {
           <div>
             <div className="space-y-8">
               <div>
-                <p className="text-sm uppercase tracking-wider text-neutral-500">
+                <p className="text-sm uppercase tracking-wider text-neutral-400">
                   Frontend
                 </p>
-                <p className="mt-3 text-lg leading-8 text-neutral-600 dark:text-neutral-400">
+                <p className="mt-3 text-lg leading-8 text-neutral-400">
                   React and TypeScript power the interface, dashboard, health
                   metric forms, and trend visualizations.
                 </p>
               </div>
 
               <div>
-                <p className="text-sm uppercase tracking-wider text-neutral-500">
+                <p className="text-sm uppercase tracking-wider text-neutral-400">
                   Backend
                 </p>
-                <p className="mt-3 text-lg leading-8 text-neutral-600 dark:text-neutral-400">
+                <p className="mt-3 text-lg leading-8 text-neutral-400">
                   FastAPI provides REST endpoints for authentication, user data,
                   and health metric operations.
                 </p>
               </div>
 
               <div>
-                <p className="text-sm uppercase tracking-wider text-neutral-500">
+                <p className="text-sm uppercase tracking-wider text-neutral-400">
                   Database
                 </p>
-                <p className="mt-3 text-lg leading-8 text-neutral-600 dark:text-neutral-400">
+                <p className="mt-3 text-lg leading-8 text-neutral-400">
                   PostgreSQL stores user accounts and personal health records,
                   accessed through SQLAlchemy.
                 </p>
               </div>
 
               <div>
-                <p className="text-sm uppercase tracking-wider text-neutral-500">
+                <p className="text-sm uppercase tracking-wider text-neutral-400">
                   Deployment
                 </p>
-                <p className="mt-3 text-lg leading-8 text-neutral-600 dark:text-neutral-400">
+                <p className="mt-3 text-lg leading-8 text-neutral-400">
                   The frontend is deployed on Vercel, the backend on Render, and
                   the PostgreSQL database on Neon.
                 </p>
@@ -219,26 +218,27 @@ export default function BioTrackPage() {
         </div>
       </section>
 
-      <section className="border-t border-neutral-200 px-8 py-24 dark:border-neutral-800 md:py-32">
-        <div className="mx-auto grid max-w-6xl gap-12 md:grid-cols-[1fr_2fr]">
+      <section className="border-t px-5 md:px-8 py-10 border-neutral-800 md:py-16">
+        <div className="mx-auto grid max-w-6xl gap-5 md:grid-cols-[1fr_2fr]">
           <div>
-            <p className="text-sm uppercase tracking-[0.2em] text-neutral-500">
+            <p className="text-sm uppercase tracking-[0.2em] text-neutral-400">
               What I Learned
             </p>
           </div>
 
           <div>
             <h2 className="text-3xl font-semibold tracking-tight md:text-5xl">
-              Building the full system was more valuable than building just the UI.
+              Building the full system was more valuable than building just the
+              UI.
             </h2>
 
-            <p className="mt-8 text-lg leading-8 text-neutral-600 dark:text-neutral-400">
+            <p className="mt-8 text-lg leading-8 text-neutral-400">
               This project helped me understand how authentication, frontend
               state, API routes, database queries, and deployment all connect in
               a real application.
             </p>
 
-            <p className="mt-6 text-lg leading-8 text-neutral-600 dark:text-neutral-400">
+            <p className="mt-6 text-lg leading-8 text-neutral-400">
               I also gained more experience debugging issues across different
               parts of the stack rather than treating the frontend and backend
               as separate projects.
@@ -247,10 +247,9 @@ export default function BioTrackPage() {
         </div>
       </section>
 
-
-      <section className="bg-neutral-950 px-8 py-24 text-white md:py-32">
+      <section className=" px-5 md:px-8 py-10 text-white md:py-16">
         <div className="mx-auto max-w-6xl">
-          <p className="text-sm uppercase tracking-[0.2em] text-neutral-500">
+          <p className="text-sm uppercase tracking-[0.2em] text-neutral-400">
             Next Project
           </p>
 

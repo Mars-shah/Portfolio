@@ -7,29 +7,28 @@ const skills = [
   "PostgreSQL",
   "Java",
   "Git",
-  "Matlab",
-  "Simbiology",
+  "MATLAB",
+  "SimBiology",
   "HTML/CSS",
   "C/C++",
-
 ];
 
 export default function Skills() {
   return (
-    <section className="bg-white px-8 py-24 text-neutral-900 dark:bg-neutral-950 dark:text-white md:py-32">
+    <section className="px-5 md:px-8 py-10  md:py-16">
       <div className="fade-up delay-4 mx-auto max-w-6xl">
-        <div className="grid gap-12 md:grid-cols-2">
+        <div className="grid gap-5 md:grid-cols-[1fr_2fr]">
           <div>
-            <p className="text-sm uppercase tracking-[0.2em] text-neutral-500">
+            <p className="text-sm uppercase tracking-[0.2em] text-neutral-400">
               Technologies
             </p>
           </div>
 
-          <div className="grid grid-cols-2 gap-x-8 gap-y-6 sm:grid-cols-3">
+          <div className="grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-3">
             {skills.map((skill) => (
               <p
                 key={skill}
-                className="border-b border-neutral-200 pb-3 text-lg dark:border-neutral-800"
+                className="border-b pb-3 text-base border-neutral-800"
               >
                 {skill}
               </p>
