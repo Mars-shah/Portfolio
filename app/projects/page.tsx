@@ -5,6 +5,18 @@ import { ArrowUpRight } from "lucide-react";
 
 const projects = [
   {
+    date: "12 / 2026",
+    title: "Pine & Post",
+    description:
+      "A pixel-art hotel management simulator featuring dynamic guest behaviour, staff automation, financial management, and hotel expansion across multiple locations.",
+    stack: "JavaScript / HTML5 Canvas / CSS / Vercel",
+    image: "/images/PineAndPost.png",
+    github: null,
+    caseStudy: null,
+    live: "https://pine-and-post.vercel.app/",
+  },
+  
+  {
     date: "08 / 2026",
     title: "Study With Focus",
     description:
