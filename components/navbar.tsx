@@ -1,5 +1,4 @@
 "use client";
-import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import {
@@ -64,8 +63,7 @@ export default function Navbar() {
     >
       <div className="wrap bar">
         <Link className="brand" href="/" aria-label="Marut Shah home">
-          <Image src="/icon.svg" width={40} height={40} alt="" unoptimized />
-          <span>Marut Shah</span>
+          Marut Shah
         </Link>
         <button
           className="mobile"

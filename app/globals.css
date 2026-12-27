@@ -99,7 +99,6 @@ nav {
   font-size: 19px;
   font-weight: 650;
   letter-spacing: -0.045em;
-  gap: 10px;
 }
 .links {
   gap: 32px;
@@ -413,11 +412,6 @@ footer {
   }
   .brand {
     font-size: 17px;
-    gap: 6px;
-    & img {
-      width: 34px;
-      height: 34px;
-    }
   }
   .mobile {
     display: grid;
@@ -512,7 +506,6 @@ footer {
   }
   .brand {
     font-size: 15px;
-    gap: 4px;
   }
   .season {
     padding-inline: 7px;
