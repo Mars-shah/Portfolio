@@ -1,5 +1,5 @@
 import Navbar from "@/components/navbar";
-import Hero from  "@/components/hero";
+import Hero from "@/components/hero";
 import FeaturedProject from "@/components/FeaturedProject";
 import About from "@/components/about";
 import Skills from "@/components/skills";
