@@ -7,7 +7,7 @@ export default function Hero() {
     <section className="hero">
       <Landscape />
       <div className="wrap intro">
-        <p>
+        <p className="eyebrow">
           <span /> McMaster University
         </p>
         <h1>
