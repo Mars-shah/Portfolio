@@ -7,7 +7,7 @@ export default function Hero() {
     <section className="hero">
       <Landscape />
       <div className="wrap intro">
-        <p className="eyebrow">
+        <p>
           <span /> McMaster University
         </p>
         <h1>
@@ -15,8 +15,7 @@ export default function Hero() {
         </h1>
         <p className="role">Software &amp; Biomedical Engineering</p>
         <p className="bio">
-          I build health tools, write software for high-altitude balloons, and
-          make cozy games in my spare time.
+          I build, design, and write software.
         </p>
         <div className="actions">
           <a className="primary" href="#featured">
